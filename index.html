@@ -12,11 +12,11 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 <body>
 <main>
 <h1>Halfbeat BETA 隐私政策</h1>
-<p>生效日期：2026 年 12 月 30 日（0.1.8 起）。<a href="#en">English version</a></p>
+<p>生效日期：0.1.14 正式发布之日。<a href="#en">English version</a></p>
 <p>Halfbeat 是一款 Chrome 扩展，只有一个用途：用 YouTube 视频做英语跟读和复习。本政策说明它处理哪些数据、用来做什么、交给谁，以及怎样删除。</p>
 
 <h2>什么时候开始处理数据</h2>
-<p>0.1.8 起，基础学习无需注册或邀请码：先阅读并同意基础功能的数据处理说明，再点击扩展图标开启学习模式，才会读取当前 YouTube 视频的字幕；关闭后停止读取。AI 功能是可选内测权益，需要另外同意 AI 数据处理说明并激活有效邀请码。邀请码过期、退出或额度用尽不影响基础学习及已有本机数据。此前版本需先激活邀请码。</p>
+<p>0.1.8 起，基础学习无需注册或邀请码：先阅读并同意基础功能的数据处理说明，再点击扩展图标开启学习模式，才会读取当前 YouTube 视频的字幕；关闭后停止读取。AI 功能是可选内测权益，需要另外同意 AI 数据处理说明。普通体验使用随机设备凭证自动启用，不需要账号或邀请码；深度内测仍需邀请码。邀请码过期、退出或额度用尽不影响基础学习及已有本机数据。此前版本需先激活邀请码。</p>
 
 <h2>保存在你电脑上的数据</h2>
 <p>以下内容保存在 Chrome 的扩展存储里，除下文列出的情况外不会离开你的电脑：</p>
@@ -30,8 +30,8 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 <h2>会发送到服务器的数据</h2>
 <ul>
 <li><strong>使用 AI 功能时：</strong>相关的字幕文字，你收藏或选中的英文及前后句，已有的译文和例句。使用「AI 挑选」时，还包括已收藏和已删除推荐的英文。开启自动精翻后，会随播放进度继续发送后面的字幕。</li>
-<li><strong>激活和使用 AI 内测时：</strong>邀请码和设备令牌。服务器数据库只保存它们的哈希值。</li>
-<li><strong>用量记录：</strong>邀请码编号、功能名称、使用次数、时间、模型用量、费用和结果代码。</li>
+<li><strong>激活和使用 AI 内测时：</strong>随机设备凭证（深度内测另需邀请码）。服务器数据库只保存凭证的哈希值；体验分配记录按时间聚合用于频率和总量限制。应用不采集设备指纹或 Google 账号。</li>
+<li><strong>用量记录：</strong>权益编号、功能名称、使用次数、时间、模型用量、费用和结果代码。</li>
 <li><strong>深度 AI 内测：</strong>仅对自愿参加的受邀用户，管理员依据成功 AI 请求的活跃日期、次数及你主动提交的反馈，人工审核是否符合续期条件，记录邀请码轮次及反馈审核结果。未记录免费用户的学习活跃度，也不以反馈是否正面作为续期条件。</li>
 <li><strong>你提交问题时：</strong>你写的文字、最近一次连接检测结果和插件版本。</li>
 </ul>
@@ -57,10 +57,10 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 
 <h2>保存多久，怎样删除</h2>
 <ul>
-<li>邀请码、用量和问题记录在内测结束后 30 天内删除。</li>
+<li>匿名体验、邀请码、用量和问题记录在内测结束后 30 天内删除；不含个人标识的累计成本与名额统计保留。</li>
 <li>你可以在内测设置页点击「在这台设备退出 AI 内测」，删除服务器上这台设备的令牌记录；如无法连接服务器，本机会停止使用该令牌，需恢复连接后才能释放服务器设备名额。</li>
-<li>要提前删除服务器上的记录，请发邮件到 wangjy_1021@163.com，附上你的邀请码。我们会在 30 天内处理。</li>
-<li>本机数据可以通过卸载扩展删除。卸载前请先导出需要保留的备份。</li>
+<li>匿名体验可在设置页删除服务器记录；已使用及已分配名额不重置。深度内测要提前删除服务器上的记录，请发邮件到 wangjy_1021@163.com，附上你的邀请码。我们会在 30 天内处理。</li>
+<li>本机数据可以通过卸载扩展删除。卸载前请先导出需要保留的备份。备份包含学习资料和部分界面设置，不包含 AI 凭证、同意记录或额度；跨扩展 ID 需要手动导入。</li>
 </ul>
 
 <h2>政策变更</h2>
@@ -70,11 +70,11 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 
 <article id="en" lang="en">
 <h1>Halfbeat BETA Privacy Policy</h1>
-<p>Effective December 30, 2026 (version 0.1.8 onward).</p>
+<p>Effective upon release of version 0.1.14.</p>
 <p>Halfbeat is a Chrome extension with a single purpose: practising and reviewing spoken English with YouTube videos. This policy explains what data it handles, why, who receives it, and how to delete it.</p>
 
 <h2>When data handling starts</h2>
-<p>Starting with version 0.1.8, basic learning requires no registration or invite code. Read and accept the basic data disclosure, then click the extension icon to turn on learning mode; captions are read only while learning mode is on. Optional AI beta features require separate AI disclosure consent and a valid invite code. Expiration, logout or exhausted AI quota does not prevent basic learning or erase existing local data. Previous versions required invite activation.</p>
+<p>Starting with version 0.1.8, basic learning requires no registration or invite code. Read and accept the basic data disclosure, then click the extension icon to turn on learning mode; captions are read only while learning mode is on. Optional AI beta features require separate AI disclosure consent. Ordinary trials activate automatically using a random installation secret, without an account or invite code; deep testers still need an invite. Expiration, logout or exhausted AI quota does not prevent basic learning or erase existing local data. Previous versions required invite activation.</p>
 
 <h2>Data kept on your computer</h2>
 <p>The following is kept in Chrome's extension storage and does not leave your computer except as described below:</p>
@@ -88,7 +88,7 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 <h2>Data sent to our server</h2>
 <ul>
 <li><strong>When you use AI features:</strong> the relevant caption text, the English you saved or selected with neighbouring sentences, and existing translations and examples. "AI 挑选" (AI picks) also sends English phrases you have saved or dismissed. If you turn on automatic translation, upcoming captions keep being sent as the video plays.</li>
-<li><strong>When you activate and use the AI beta:</strong> your invite code and device token. Our database stores only their hashes.</li>
+<li><strong>When you activate and use the AI beta:</strong> a random installation secret (and invite code for deep trials). Our database stores hashes. Admission timestamps are aggregated for rate and admission limits. The app does not collect device fingerprints or Google accounts.</li>
 <li><strong>Usage records:</strong> invite ID, feature name, counts, times, model usage, cost and result code.</li>
 <li><strong>Optional deep AI beta:</strong> for invited volunteers only, the administrator uses successful AI-request dates and counts, plus feedback you voluntarily submit, to manually assess renewal eligibility and record trial rounds and feedback review outcomes. We do not track free users’ learning activity or require positive feedback for renewal.</li>
 <li><strong>When you submit a report:</strong> the text you write, your latest connection check and the extension version.</li>
@@ -115,9 +115,9 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 
 <h2>Retention and deletion</h2>
 <ul>
-<li>Invite, usage and report records are deleted within 30 days after the beta ends.</li>
+<li>Anonymous trial, invite, usage and report records are deleted within 30 days after the beta ends; aggregate cost and admission counts without personal identifiers are retained.</li>
 <li>To delete this device's token record from the server, click "在这台设备退出 AI 内测" (leave the beta on this device) on the settings page.</li>
-<li>To have server records deleted earlier, email wangjy_1021@163.com with your invite code. We will act within 30 days.</li>
+<li>Anonymous trial records may be deleted in settings without resetting admission or cost counts. For deep trials, to have server records deleted earlier, email wangjy_1021@163.com with your invite code. We will act within 30 days.</li>
 <li>Uninstalling the extension deletes local data. Export any backup you want to keep first.</li>
 </ul>
 
