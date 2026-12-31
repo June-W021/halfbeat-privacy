@@ -12,11 +12,11 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 <body>
 <main>
 <h1>Halfbeat BETA 隐私政策</h1>
-<p>生效日期：0.1.14 正式发布之日。<a href="#en">English version</a></p>
+<p>生效日期：0.1.16 正式发布之日。<a href="#en">English version</a></p>
 <p>Halfbeat 是一款 Chrome 扩展，只有一个用途：用 YouTube 视频做英语跟读和复习。本政策说明它处理哪些数据、用来做什么、交给谁，以及怎样删除。</p>
 
 <h2>什么时候开始处理数据</h2>
-<p>0.1.8 起，基础学习无需注册或邀请码：先阅读并同意基础功能的数据处理说明，再点击扩展图标开启学习模式，才会读取当前 YouTube 视频的字幕；关闭后停止读取。AI 功能是可选内测权益，需要另外同意 AI 数据处理说明。普通体验使用随机设备凭证自动启用，不需要账号或邀请码；深度内测仍需邀请码。邀请码过期、退出或额度用尽不影响基础学习及已有本机数据。此前版本需先激活邀请码。</p>
+<p>0.1.8 起，基础学习无需注册或邀请码：先阅读并同意基础功能的数据处理说明，再点击扩展图标开启学习模式，才会读取当前 YouTube 视频的字幕；关闭后停止读取。AI 功能是可选内测权益，需要另外同意 AI 数据处理说明。普通体验使用随机设备凭证自动启用，不需要账号或邀请码；深度内测需要邮箱验证码登录和邀请码。邀请码过期、退出或额度用尽不影响基础学习及已有本机数据。此前版本需先激活邀请码。</p>
 
 <h2>保存在你电脑上的数据</h2>
 <p>以下内容保存在 Chrome 的扩展存储里，除下文列出的情况外不会离开你的电脑：</p>
@@ -35,8 +35,10 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 <li><strong>深度 AI 内测：</strong>仅对自愿参加的受邀用户，管理员依据成功 AI 请求的活跃日期、次数及你主动提交的反馈，人工审核是否符合续期条件，记录邀请码轮次及反馈审核结果。未记录免费用户的学习活跃度，也不以反馈是否正面作为续期条件。</li>
 <li><strong>你提交问题时：</strong>你写的文字、最近一次连接检测结果和插件版本。</li>
 </ul>
-<p>AI 请求不包含视频链接、YouTube 账号、备注或复习记录。内测服务器不会把字幕、译文或收藏写入数据库或应用日志。</p>
+<p>AI 请求不包含视频链接、YouTube 账号、备注或复习记录。AI 请求正文不会写入数据库或应用日志。Pro 用户主动同意云同步后，学习数据由独立同步接口保存至个人账号。</p>
 
+<h2>Pro 账号及云同步</h2>
+<p>邮箱验证码由 Supabase Auth 和阿里云邮件推送（DirectMail）处理；邮箱、账号 ID、登录会话及权益绑定用于认证和恢复。主动同意云同步后，每个账号独立保存收藏、复习、学习材料、已练习视频的编号与进度、已保存字幕及修改、译文和部分偏好，不保存完整浏览历史、诊断、AI 凭证、音视频文件。资料用于跨设备恢复，不发送给 AI 服务用于同步。云端资料及账号保留用于正式版恢复，直到你主动删除账号；Pro 到期后可读取已保存的数据但暂停上传。可在个人主页退出、取消同步或永久删除账号与云端学习资料；本机资料不随云端删除。阿里云邮件推送仅接收验证码投递所需的邮箱地址、邮件正文及投递状态；不会接收学习资料。</p>
 <h2>谁会收到数据</h2>
 <ul>
 <li><strong>Supabase</strong> 托管内测服务器和数据库，数据库位于新加坡。它的平台日志可能记录 IP 地址、浏览器信息等网络请求信息，并按它的规则保留。</li>
@@ -59,8 +61,8 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 <ul>
 <li>匿名体验、邀请码、用量和问题记录在内测结束后 30 天内删除；不含个人标识的累计成本与名额统计保留。</li>
 <li>你可以在内测设置页点击「在这台设备退出 AI 内测」，删除服务器上这台设备的令牌记录；如无法连接服务器，本机会停止使用该令牌，需恢复连接后才能释放服务器设备名额。</li>
-<li>匿名体验可在设置页删除服务器记录；已使用及已分配名额不重置。深度内测要提前删除服务器上的记录，请发邮件到 wangjy_1021@163.com，附上你的邀请码。我们会在 30 天内处理。</li>
-<li>本机数据可以通过卸载扩展删除。卸载前请先导出需要保留的备份。备份包含学习资料和部分界面设置，不包含 AI 凭证、同意记录或额度；跨扩展 ID 需要手动导入。</li>
+<li>匿名体验可在设置页删除服务器记录；已使用及已分配名额不重置。Pro 账号可直接在个人主页删除；旧版邀请码的记录可发邮件到 halfbeatsupport@163.com，附上邀请码。我们会在 30 天内处理。</li>
+<li>本机数据可以通过卸载扩展删除。卸载前请先导出需要保留的备份。备份包含学习资料和部分界面设置，不包含 AI 凭证、同意记录或额度；免费用户跨扩展 ID 需手动导入；已同步的 Pro 用户可登录同一账号自动恢复。</li>
 </ul>
 
 <h2>政策变更</h2>
@@ -70,11 +72,11 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 
 <article id="en" lang="en">
 <h1>Halfbeat BETA Privacy Policy</h1>
-<p>Effective upon release of version 0.1.14.</p>
+<p>Effective upon release of version 0.1.16.</p>
 <p>Halfbeat is a Chrome extension with a single purpose: practising and reviewing spoken English with YouTube videos. This policy explains what data it handles, why, who receives it, and how to delete it.</p>
 
 <h2>When data handling starts</h2>
-<p>Starting with version 0.1.8, basic learning requires no registration or invite code. Read and accept the basic data disclosure, then click the extension icon to turn on learning mode; captions are read only while learning mode is on. Optional AI beta features require separate AI disclosure consent. Ordinary trials activate automatically using a random installation secret, without an account or invite code; deep testers still need an invite. Expiration, logout or exhausted AI quota does not prevent basic learning or erase existing local data. Previous versions required invite activation.</p>
+<p>Starting with version 0.1.8, basic learning requires no registration or invite code. Read and accept the basic data disclosure, then click the extension icon to turn on learning mode; captions are read only while learning mode is on. Optional AI beta features require separate AI disclosure consent. Ordinary trials activate automatically using a random installation secret, without an account or invite code; deep testers sign in by email verification code and redeem an invite. Expiration, logout or exhausted AI quota does not prevent basic learning or erase existing local data. Previous versions required invite activation.</p>
 
 <h2>Data kept on your computer</h2>
 <p>The following is kept in Chrome's extension storage and does not leave your computer except as described below:</p>
@@ -93,8 +95,10 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 <li><strong>Optional deep AI beta:</strong> for invited volunteers only, the administrator uses successful AI-request dates and counts, plus feedback you voluntarily submit, to manually assess renewal eligibility and record trial rounds and feedback review outcomes. We do not track free users’ learning activity or require positive feedback for renewal.</li>
 <li><strong>When you submit a report:</strong> the text you write, your latest connection check and the extension version.</li>
 </ul>
-<p>AI requests do not include video links, your YouTube account, notes or review history. Our server does not write captions, translations or saved phrases to its database or application logs.</p>
+<p>AI requests do not include video links, your YouTube account, notes or review history. AI request bodies are not stored in the database or application logs; separately consented Pro learning data is stored in the account sync database.</p>
 
+<h2>Pro accounts and cloud sync</h2>
+<p>Email verification is handled by Supabase Auth and Alibaba Cloud DirectMail. Email address, account ID, session and entitlement association are used for authentication and account recovery. With explicit sync consent, saved expressions, review and learning materials, practised video IDs and progress, saved captions, edits, translations and selected preferences are stored separately per account for cross-device recovery. Complete browsing history, diagnostics, AI credentials and media files are not synced. Sync data is not sent to AI providers for synchronization. Account and cloud records persist for formal release recovery until account deletion; expired Pro accounts can download saved data but cannot upload changes. The profile page allows sign-out, disabling sync and permanent deletion of the account and its cloud learning records; local records remain. Alibaba Cloud DirectMail processes only the recipient email address, verification email content and delivery status required for email delivery, not learning records.</p>
 <h2>Who receives data</h2>
 <ul>
 <li><strong>Supabase</strong> hosts our server and database; the database is in Singapore. Its platform logs may record network request information such as IP address and browser details, and it keeps them under its own rules.</li>
@@ -117,8 +121,8 @@ h1 { line-height: 1.3; } h2 { margin-top: 2em; font-size: 1.2em; } a { color: #0
 <ul>
 <li>Anonymous trial, invite, usage and report records are deleted within 30 days after the beta ends; aggregate cost and admission counts without personal identifiers are retained.</li>
 <li>To delete this device's token record from the server, click "在这台设备退出 AI 内测" (leave the beta on this device) on the settings page.</li>
-<li>Anonymous trial records may be deleted in settings without resetting admission or cost counts. For deep trials, to have server records deleted earlier, email wangjy_1021@163.com with your invite code. We will act within 30 days.</li>
-<li>Uninstalling the extension deletes local data. Export any backup you want to keep first.</li>
+<li>Anonymous trial records may be deleted in settings without resetting admission or cost counts. Pro users can delete their account in the profile page. For legacy invite records, email halfbeatsupport@163.com with your invite code. We will act within 30 days.</li>
+<li>Uninstalling the extension deletes local data. Free users should export any backup they want to keep first; synced Pro users can restore using the same account.</li>
 </ul>
 
 <h2>Changes</h2>
